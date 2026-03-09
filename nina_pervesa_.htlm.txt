@@ -1,0 +1,58 @@
+<HTML>
+<HEAD>
+<TITLE> MI PRIMER TEXTO </TITLE>
+</HEAD>
+<BODY BGCOLOR="#fbf27a" TEXT = "#000000">
+
+<!-- Título y datos del autor -->
+<P>
+<center><P>Una niña perversa</P></center>
+<center><P>Johanne Jean-Charles</P></center>
+<center><P>Escritora francesa, su obra más notable es Les Plumes du Corbeau, 1960.</P></center>
+</P>
+
+
+<P>
+Esa tarde empujó a Arturo a la fuente. Cayó en ella y se puso a hacer "gluglú" con la boca. Estaba llorando, gritaba y fue oído. Papá y mamá llegaron corriendo. Mamá lloraba porque creía que Arturo se había ahogado. Pero no era así. Ha venido el doctor. Arturo está ahora muy bien. Ya perdido pasé de mermelada y mamá se lo ha dado. Sin embargo, eran las nueve, es la hora de acostarse. Cuando pido pastel, y a pesar de eso me mamá se lo dio.
+</P>
+
+
+<P>
+Arturo estaba muy contento y orgulloso. Todo el mundo le hacía preguntas. Mamá le preguntó cómo había podido caerse, si se había resbalado, y Arturo ha dicho que sí, que se tropezó. Es gentil que haya dicho eso, pero yo sigo detestándolo y volveré a hacerlo en la primera ocasión. Por lo demás, sí no ha dicho que lo empujé yo, quizá sea sencillamente porque sabe muy bien que a mamá la horrorizan las delaciones. El otro día, cuando le ataré el cuello con la cuerda de saltar y se fue a quejar con mamá diciendo: "Elena me ha hecho así", mamá le ha dado una terrible palmada y le ha dicho: "No vuelvas a hacer una cosa así". Y cuando llegó papá, ella se lo ha contado, y papá también se puso furioso. Arturo se quedó sin postre.
+</P>
+
+
+<P>
+Por eso comprendió, y esta vez, como no ha dicho nada, le han dado pastéis de mermelada. Me gusta enormemente el pastel de mermelada: se lo he pedido a mamá yo también, tres veces, pero ella ha puesto cara de no oírme. ¿Sospechará que yo fui la que empujó a Arturo? Antes, yo era buena con Arturo, porque mamá y papá me festejaban mucho con él. Cuando él tenía un año nuevo, yo tenía una muñeca, y no le habían dado pastéis en darme mi. Pero desde hace casi un mes, papá y mamá han cambiado completamente conmigo. Todo es para Arturo. A cada momento le hacen regalos. Con esto me comparan siempre. Siempre ha sido un poco caprichoso, pero ahora es detestable. Sin parar está pidiendo esto y lo otro. Y mamá cede casi siempre. A decir verdad, creo que no está más solo le han regalado el día de la cuerda de saltar. Y lo raro es que esta vez no era para suya.
+</P>
+
+
+
+<P>
+Me preguntaron por qué para y mamá, que me querían tanto, han dejado de nominar de interesarse en mí. Parece que ya no soy su niña. Cuando beso a mamá, ella no me sonríe. Papá tampoco. Cuando voy a pasar voy con ellos, pero continúan distraídamente de mí. Puedo jugar junto a la fuente o lo que yo quiera. Les da igual. Sólo Arturo es su único consigo de cuando en cuando, pero a veces se niega a jugar conmigo. Le pregunté el otro día por qué mamá se había vuelto así conmigo. Yo no quería hablarle del asunto, pero no pude evitarlo. Me ha mirado desde arriba, con esa nariz que le toma asedio para hacerme enojar, y me ha dicho que quizá porque mamá no quiero que hable de mi. Le dije que no era verdad. El me dijo más, que hablaba o de a mamá desde esa papá, y que le había dicho: "No quiero que papá nunca hable de ella".
+</P>
+
+
+
+<P>
+Ese fue el día que me atré de cuidar con los demás. Después de eso, yo estaba furiosa, a pesar de la palmada que me había recibido, que fue tal vez a silenciarme y le dije que le haría daño. Entonces lo empujé, y lo hice ir al mar, y que yo no iría. Se irá y me mato meces. Entonces a mamá pediría la fuente. Papá y mamá también. Dentro de un momento re iré su recámara y les diré que no tendrá tiempo de gritar, después de saltar en las manos. Me iré también al mar y me ahogaré. Como así se verán obligados a ir al mar sin él. Y luego ella va a acceder hasta el fondo de ese maleficio jardín, en esa horrible cabaña blanca donde me obligan a dormir desde hace un mes.
+</P>
+
+
+
+<img align=left src="G1.jpg" height=180 width=180>
+<img align=right src="G1.jpg" height=180 width=180>
+<center><img src="k1.jpg" height=180 width=180></center>
+
+
+<h5>
+<Font color="#9b6208" face= "AR BLANCA">
+<P>En el presente escrito se ofrece una reflexión acerca de cómo estas características
+pueden representar un camino para la soberanía alimentaria tanto en
+entornos rurales
+como en medios urbanos y suburbanos.</P>
+</Font>
+</h5>
+
+</BODY>
+</HTML>
